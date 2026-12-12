@@ -3,7 +3,9 @@
   "mandatory": true,
   "download_url": "https://github.com/ngquangdepvcl65-alt/yt2tiktok-studio/releases/latest/download/YT2TikTok-AI-Studio-Share.zip",
   "changelog": "",
-  "revoked_keys": [],
+  "revoked_keys": [
+    "K9580F642"
+  ],
   "key_overrides": {
     "KCB178441": {
       "revoked": false,
@@ -11,7 +13,7 @@
       "machine_id": ""
     },
     "K9580F642": {
-      "revoked": false,
+      "revoked": true,
       "expires_at": 0,
       "machine_id": ""
     }
