@@ -13,11 +13,6 @@
     "KE3EF6105"
   ],
   "key_overrides": {
-    "K28E87E83": {
-      "revoked": true,
-      "expires_at": 1799691462,
-      "machine_id": "PC-1711-D1DE-A2D5"
-    },
     "K6A4730C5": {
       "revoked": false,
       "expires_at": 1799691098,
