@@ -11,11 +11,5 @@
     "KCB178441",
     "KE3EF6105"
   ],
-  "key_overrides": {
-    "K9580F642": {
-      "revoked": true,
-      "expires_at": 0,
-      "machine_id": ""
-    }
-  }
+  "key_overrides": {}
 }
