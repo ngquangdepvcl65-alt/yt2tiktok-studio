@@ -1,9 +1,9 @@
 {
-  "version": "2.2.0",
-  "mandatory": false,
-  "release_published": false,
-  "download_url": "https://github.com/ngquangdepvcl65-alt/yt2tiktok-studio/releases/latest/download/YT2TikTok-AI-Studio-Share.zip",
-  "changelog": "",
+  "version": "2.2.1",
+  "mandatory": true,
+  "release_published": true,
+  "download_url": "https://github.com/ngquangdepvcl65-alt/yt2tiktok-studio/releases/download/v2.2.1/YT2TikTok-AI-Studio-Share.zip",
+  "changelog": "- Tối ưu tốc độ & sửa lỗi ổn định hệ thống",
   "revoked_keys": [
     "K067074EA",
     "K28E87E83",
