@@ -6,6 +6,7 @@
   "changelog": "",
   "revoked_keys": [
     "K067074EA",
+    "K28E87E83",
     "K9580F642",
     "KB209D805",
     "KCB178441",
@@ -13,7 +14,7 @@
   ],
   "key_overrides": {
     "K28E87E83": {
-      "revoked": false,
+      "revoked": true,
       "expires_at": 1799691462,
       "machine_id": "PC-1711-D1DE-A2D5"
     },
