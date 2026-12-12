@@ -11,5 +11,11 @@
     "KCB178441",
     "KE3EF6105"
   ],
-  "key_overrides": {}
+  "key_overrides": {
+    "K6A4730C5": {
+      "revoked": false,
+      "expires_at": 1799691098,
+      "machine_id": ""
+    }
+  }
 }
