@@ -7,14 +7,10 @@
   "revoked_keys": [
     "K067074EA",
     "K9580F642",
+    "KB209D805",
     "KCB178441"
   ],
   "key_overrides": {
-    "KB209D805": {
-      "revoked": false,
-      "expires_at": 1799690772,
-      "machine_id": "YT2TT-EYJPZCI6IKTCMJA5RDGWNSISINUIOIJLAMOHY2GGAMOGBMCILCJPYXQIOJE3OTCWOTG3NZISIMV4CCI6MTC5OTY5MDC3MN0-2DYSAMD9N59PB0-D"
-    },
     "KCB178441": {
       "revoked": true,
       "expires_at": 1799684042,
